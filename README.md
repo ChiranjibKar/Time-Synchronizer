@@ -137,3 +137,7 @@ This project is licensed under **CBtronix Labs Source License v2.0 (CBLSL v2.0)*
 This is **not fully open-source**. The source is shared with restrictions.
 
 See [LICENSE](./LICENSE) for full terms.
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3cff,100:00f5ff&height=100&section=footer"/>
+</p>
